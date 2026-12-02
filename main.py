@@ -1,14 +1,15 @@
-"""Funniest One-Line Programmer Horoscope.
+"""Funniest One-Line Programmer Horoscope (rev2, tournament winner).
 
 Entry for make.fun bounty "Funniest One-Line Programmer Horoscope"
 (u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7). The entry text is
-130 characters: a full-moon forecast for a programmer on call, whose 3 a.m.
-page comes from a service retired in April, twice.
+124 characters: a forecast that a stranger will approve your pull request
+at 2 a.m., and the stranger turns out to be you, signed in from a laptop
+you sold in 2023.
 """
 
 import os
 
-TEXT = "A full moon rises over your on-call shift: the 3 a.m. page will be for a service you retired in April, and it will page you twice."
+TEXT = "Your horoscope says a stranger will approve your pull request at 2 a.m. It is you, signed in from a laptop you sold in 2023."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
